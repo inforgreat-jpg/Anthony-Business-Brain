@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFO Weekly Revenue Report 2026-12-04</title>
+<style>
+:root{--primary:#F05A28;--bg:#0A0A0A;--card:#141414;--line:#262626;--text:#F2F2F2;--muted:#9A9A9A;--green:#2ECC71;--amber:#F5B83D;--red:#FF4D4D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;padding:24px 16px 48px}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px}h1 span{color:var(--primary)}
+.sub{color:var(--muted);margin:0 0 24px}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin:32px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.metric{border-top:4px solid var(--c)}
+.metric.green{--c:var(--green)}.metric.amber{--c:var(--amber)}.metric.red{--c:var(--red)}
+.label{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.val{font-size:28px;font-weight:700;margin:6px 0 4px}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;color:#0A0A0A;background:var(--c)}
+.note{color:var(--muted);font-size:13px;margin-top:8px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);font-size:14px}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+td.n,th.n{text-align:right}
+.scroll{overflow-x:auto}
+.flag{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:14px 16px;margin-bottom:10px}
+.flag b{display:block;margin-bottom:4px}
+.next{color:var(--primary);font-weight:600}
+.msg{background:#101010;border:1px dashed var(--primary);border-radius:10px;padding:16px;color:var(--text)}
+.src{color:var(--muted);font-size:12px;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><span>CFO</span> Weekly Revenue Report</h1>
+<p class="sub">Week ending Fri 4 Dec 2026 (28 Nov to 4 Dec) · Institute for Greatness · all amounts SGD</p>
+
+<h2>Scorecard</h2>
+<div class="grid">
+  <div class="card metric green">
+    <div class="label">1. Weekly Revenue</div>
+    <div class="val">2,175.00</div>
+    <span class="tag">UP</span>
+    <div class="note">Hupo (Ami Labs) INV-000040 received 30 Nov. Last week: 0.00.</div>
+  </div>
+  <div class="card metric amber">
+    <div class="label">2. Pipeline Health</div>
+    <div class="val">10,151.35</div>
+    <span class="tag">WATCH</span>
+    <div class="note">3 active deals, none stalled 21+ days. Oldest is 15 days, still unsent.</div>
+  </div>
+  <div class="card metric amber">
+    <div class="label">3. Unpaid Invoices</div>
+    <div class="val">0 sent</div>
+    <span class="tag">3 DRAFTS</span>
+    <div class="note">Nothing is 7+ days overdue. SGD 10,151.35 sits in drafts that were never sent.</div>
+  </div>
+  <div class="card metric amber">
+    <div class="label">4. Monthly Run Rate</div>
+    <div class="val">0.00 MTD</div>
+    <span class="tag">NO TARGET</span>
+    <div class="note">Nov actual 4,915.40. Sep to Nov average 4,409. No target in the positioning document.</div>
+  </div>
+</div>
+
+<h2>Pipeline</h2>
+<div class="card">
+  <div class="label">Total value in play</div>
+  <div class="val">SGD 10,151.35 <span style="font-size:14px;color:var(--muted)">across 3 deals</span></div>
+  <div class="scroll"><table>
+    <tr><th>Deal</th><th>Stage</th><th>Age</th><th class="n">Value</th><th>Stalled 21+ days</th></tr>
+    <tr><td>Lawrence Ong (INV-000042)</td><td>Draft, due 9 Dec</td><td>0 days</td><td class="n">7,000.00</td><td>No</td></tr>
+    <tr><td>Momenta (INV-000041)</td><td>Draft, due 16 Jan</td><td>2 days</td><td class="n">1,651.35</td><td>No</td></tr>
+    <tr><td>Momenta (INV-000039)</td><td>Draft, due 3 Jan</td><td>15 days</td><td class="n">1,500.00</td><td>No, but closest</td></tr>
+  </table></div>
+  <div class="note">Notion holds no pipeline or revenue database, so open deals are taken from Zoho Books draft invoices.</div>
+</div>
+
+<h2>Unpaid invoices</h2>
+<div class="card scroll">
+  <table>
+    <tr><th>Invoice</th><th>Customer</th><th>Issued</th><th>Due</th><th>Status</th><th class="n">Balance</th><th>Overdue 7+ days</th></tr>
+    <tr><td>INV-000042</td><td>Lawrence Ong</td><td>4 Dec</td><td>9 Dec</td><td>Draft</td><td class="n">7,000.00</td><td>No</td></tr>
+    <tr><td>INV-000041</td><td>Momenta</td><td>2 Dec</td><td>16 Jan</td><td>Draft</td><td class="n">1,651.35</td><td>No</td></tr>
+    <tr><td>INV-000039</td><td>Momenta</td><td>19 Nov</td><td>3 Jan</td><td>Draft</td><td class="n">1,500.00</td><td>No</td></tr>
+    <tr><th colspan="5">Total outstanding</th><th class="n">10,151.35</th><th></th></tr>
+  </table>
+  <div class="note">Gmail shows no invoices sent and no overdue chasers this week. Week expenses logged: SGD 167.76 (Zoom annual plan).</div>
+</div>
+
+<h2>Attention flags</h2>
+<div class="flag"><b>1. Send INV-000042 to Lawrence Ong today (SGD 7,000)</b>It is the biggest item in the pipeline and falls due on 9 Dec, five days away. <span class="next">Next step: review and send it from Zoho Books today.</span></div>
+<div class="flag"><b>2. Two Momenta invoices are sitting unsent (SGD 3,151.35)</b>INV-000039 has been a draft since 19 Nov. Nothing can be collected until it goes out. <span class="next">Next step: send INV-000039 and INV-000041 together in one email to Momenta.</span></div>
+<div class="flag"><b>3. No monthly revenue target exists</b>The positioning document says the target is missing, so the run rate cannot be scored. <span class="next">Next step: add a monthly SGD target to the brand positioning file. December is at 0 received after 4 days.</span></div>
+
+<h2>Follow-up message</h2>
+<div class="msg">No invoice is 7+ days unpaid, so no chaser is needed this week. Send the three drafts first.</div>
+
+<p class="src">Sources: Zoho Books (invoices, payments, expenses), Gmail (last 14 days), Notion (no revenue, pipeline or invoice database found). Brand color from the positioning document: #F05A28.</p>
+</div>
+</body>
+</html>
