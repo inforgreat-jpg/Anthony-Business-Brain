@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFO Weekly Revenue Report - 2026-12-18</title>
+<style>
+:root{--primary:#E8294C;--bg:#0A0A0A;--card:#141414;--line:#262626;--text:#F2F2F2;--muted:#8E8E8E;--green:#22C55E;--amber:#F59E0B;--red:#EF4444}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;line-height:1.5;padding:32px 20px}
+.wrap{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px;font-size:26px}
+h1 span{color:var(--primary)}
+.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+.banner{border:1px solid var(--amber);background:rgba(245,158,11,.08);border-radius:10px;padding:14px 16px;font-size:14px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.metric{border-top:4px solid var(--muted)}
+.metric.green{border-top-color:var(--green)}.metric.amber{border-top-color:var(--amber)}.metric.red{border-top-color:var(--red)}
+.label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.value{font-size:28px;font-weight:700;margin:6px 0}
+.note{font-size:13px;color:var(--muted)}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:6px}
+.pill.amber{background:rgba(245,158,11,.15);color:var(--amber)}.pill.red{background:rgba(239,68,68,.15);color:var(--red)}
+h2{font-size:16px;margin:28px 0 10px;color:var(--primary);text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase}
+.flag{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--primary);border-radius:8px;padding:12px 14px;margin-bottom:10px;font-size:14px}
+.flag b{display:block;margin-bottom:2px}
+.next{color:var(--muted)}
+.msg{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:14px;font-size:14px;color:var(--muted)}
+footer{margin-top:32px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><span>CFO</span> Weekly Revenue</h1>
+  <div class="sub">Friday, 18 December 2026 &middot; Week of 11 to 18 December</div>
+
+  <div class="banner"><b>Data gap.</b> Notion holds no revenue, pipeline, invoice or expense records for this period (only a 2024 Monthly Budget template). Gmail shows no client invoices sent and no client payment confirmations this week. The positioning document was not found, so the brand color defaulted to #E8294C and no monthly target exists. Nothing below is estimated.</div>
+
+  <div class="grid">
+    <div class="card metric amber">
+      <div class="label">Weekly Revenue</div>
+      <div class="value">No data</div>
+      <div class="note">No received-revenue record found. Last week: no data, so no up/flat/down flag. One HSBC fund transfer credit advice (17 Dec, ref DCH20738849) is unverified and unattributed.</div>
+    </div>
+    <div class="card metric amber">
+      <div class="label">Pipeline Health</div>
+      <div class="value">No data</div>
+      <div class="note">No pipeline database found in Notion.</div>
+    </div>
+    <div class="card metric amber">
+      <div class="label">Unpaid Invoices</div>
+      <div class="value">No data</div>
+      <div class="note">No invoices sent or outstanding found in Notion or Gmail.</div>
+    </div>
+    <div class="card metric red">
+      <div class="label">Monthly Run Rate</div>
+      <div class="value">No target</div>
+      <div class="note">No positioning-[name].md in the repo or Notion, so no target to compare against.</div>
+    </div>
+  </div>
+
+  <h2>Pipeline</h2>
+  <div class="card">
+    <div class="label">Total value &middot; Active deals &middot; Stalled 21+ days</div>
+    <div class="value">0 deals found</div>
+    <div class="note">Notion search for pipeline returned nothing. Point the routine at the deals database to populate this card.</div>
+  </div>
+
+  <h2>Unpaid Invoices</h2>
+  <table>
+    <thead><tr><th>Client</th><th>Invoice</th><th>Amount</th><th>Days overdue</th><th>Status</th></tr></thead>
+    <tbody><tr><td colspan="5" class="note">No outstanding invoices found in connected sources.</td></tr></tbody>
+  </table>
+
+  <h2>Attention Flags</h2>
+  <div class="flag"><b>1. Revenue sources are not connected to this report <span class="pill red">ACTION</span></b>
+    <span class="next">Next step: share the Notion revenue, deals and invoices databases with the connector, or confirm Zoho Books is the source of record and add it to the routine.</span></div>
+  <div class="flag"><b>2. Positioning document missing, no revenue target <span class="pill red">ACTION</span></b>
+    <span class="next">Next step: save positioning-[name].md (brand hex and monthly target) to the repo root so run rate can be scored.</span></div>
+  <div class="flag"><b>3. Riverside card declined repeatedly <span class="pill amber">WATCH</span></b>
+    <span class="next">Wise reported declines on 14, 15, 16, 17 and 18 Dec. Next step: update the payment method on the Riverside account today.</span></div>
+
+  <h2>Copy-ready Follow-up Message</h2>
+  <div class="msg">None needed. No invoice is confirmed 7+ days unpaid.</div>
+
+  <footer>Generated by the scheduled CFO Weekly Revenue routine. Sources checked: Notion, Gmail.</footer>
+</div>
+</body>
+</html>
